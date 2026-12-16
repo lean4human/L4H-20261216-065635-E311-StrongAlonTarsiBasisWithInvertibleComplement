@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "特征二时仍允许无限的有理函数域作底域。",
+      "clause": "field",
+      "conclusion": "构造的两个矩阵始终在最初选择的域中。",
+      "definitions": "域结构与同一个素数特征实例共同限制标量。",
+      "dependencies": "域特征保证重复次数小于特征，避免阶乘自动为零。",
+      "hypotheses": "不要求有限性，故同时包含素域及其任意扩域。",
+      "nonvacuity": "素域自身是可用实例，因此可以对它作特化。",
+      "quantifiers": "先给素数与阶数，再对每个具备指定特征的域量化。",
+      "scope_and_credit": "作者版明确指任意正特征域，未收窄为有限域。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零阶时行列式为一，所有空块都满足前提。",
+      "clause": "blocks",
+      "conclusion": "给定合规输入后才寻找划分，不预先固定各组。",
+      "definitions": "每个方阵以统一的行、列有限类型为指标。",
+      "dependencies": "块号保留重复向量，区分来自不同矩阵的列。",
+      "hypotheses": "逐块行列式非零等价于每一块可逆。",
+      "nonvacuity": "同一单位阵重复给出每一正阶的合规输入。",
+      "quantifiers": "每个素数对应相同数目的输入方块，需全部满足条件。",
+      "scope_and_credit": "原文要求恰为特征那么多块，更多块的结论不足。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "特征二时两组都是原来的阶数那么宽。",
+      "clause": "partition",
+      "conclusion": "满射性保证全部列都得到分配，不能扔掉难处理的列。",
+      "definitions": "不交和的一侧有阶数乘特征减一的列，另一侧有原阶数列。",
+      "dependencies": "在同一组内置换列不影响积和式或行列式的非零性。",
+      "hypotheses": "双射的单射性排除两组共用任意一个输入位置。",
+      "nonvacuity": "两部分的总列数与所有输入块的列数相符。",
+      "quantifiers": "存在一个双射为两个输出组同时选择列位置。",
+      "scope_and_credit": "与原文的整组划分要求一致，强于只取一个子矩阵。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "一阶非零标量时积和式为各选中标量乘积再乘非零阶乘。",
+      "clause": "stack",
+      "conclusion": "条件为积和式非零，和第二组可逆性同时成立。",
+      "definitions": "左侧标记选取第一组列，每个原行按拷贝数重复。",
+      "dependencies": "对应原文定义，作者版用同一重复行操作定义该量。",
+      "hypotheses": "叠放成方阵后才取积和式，在原域中比较。",
+      "nonvacuity": "输入全部为单位块时取除最后一块外的全部列即可。",
+      "quantifiers": "对第一组全部列要求一次统一的重复行检验。",
+      "scope_and_credit": "限制到素域并丢掉补集条件可推出首条猜想。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零阶余矩阵的行列式为一，符合标准空行列式约定。",
+      "clause": "remaining",
+      "conclusion": "行列式不为零使所得补集可逆，不能只要求部分列非零。",
+      "definitions": "使用右侧编号依次读出全部行，从而组成原阶数方阵。",
+      "dependencies": "域上的行列式可逆判别用于第二组，与第一组条件独立。",
+      "hypotheses": "这些位置正好是第一组的补集，不允许另行选择。",
+      "nonvacuity": "若各块均为单位阵，留下一个完整块满足补集要求。",
+      "quantifiers": "第二组与第一组共同依赖同一个列位置双射。",
+      "scope_and_credit": "作者版第三节猜想三之四和网页末段都明确保留该条件。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d839843bc948367d28663e246108c2a168965a388c3e0c248904c220a2301b19",
+  "repository": "lean4human/L4H-20261216-065635-E311-StrongAlonTarsiBasisWithInvertibleComplement",
+  "reviewer_operation": "site-review-oytzQO6PoQ25gMIAA3H9i4gTCQEDglR7Wh3sPS4Cxfc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原文第二个猜想允许任意指定素特征的域，还要求补集组成可逆矩阵。与作者版第十页的猜想三之四对照，逐项检验全称参数、分组双射、重复行积和式和剩余列行列式。",
+  "source_digest": "65ce515167a5dd145e35c308a3b8838f4b5e5ae8c36bacdc2dca1daf32f8d723",
+  "target_id": "proposition"
+}
