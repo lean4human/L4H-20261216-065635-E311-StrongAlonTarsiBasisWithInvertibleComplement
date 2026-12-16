@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a field of characteristic $ p $",
+      "id": "field",
+      "lean_fragment": "∀ (K : Type) [Field K] [CharP K p]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "are invertible",
+      "id": "blocks",
+      "lean_fragment": "(∀ r, (B r).det ≠ 0)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "partition the columns",
+      "id": "partition",
+      "lean_fragment": "∃ f : ((Fin (p - 1) × Fin n) ⊕ Fin n) ≃ (Fin p × Fin n)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ A $ is an AT-base",
+      "id": "stack",
+      "lean_fragment": "isAlonTarsiBasis p n (fun i j => B (f (Sum.inl j)).1 i (f (Sum.inl j)).2)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ C $ is invertible",
+      "id": "remaining",
+      "lean_fragment": "B (f (Sum.inr j)).1 i (f (Sum.inr j)).2)).det ≠ 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-6387a906449995092eb866424ce603b600f5f5f1",
+  "reading": {
+    "en": {
+      "contribution": "The selected columns must pass the permanent test while all remaining columns form a linear basis. Both requirements apply to the same partition.",
+      "credit": "The Open Problem Garden entry recounts a strengthening attributed to Matt DeVos in his earlier work Matrix Choosability.",
+      "motivation": "An arbitrary selection could leave a singular complement. The stronger condition asks for a usable basis on each side.",
+      "statement": "Let $p$ be prime, $K$ any field of characteristic $p$, and $B_1,\\ldots,B_p$ invertible $n\\times n$ matrices over $K$, where $n\\ge0$. Can the columns of $[B_1\\ \\cdots\\ B_p]$ be partitioned into an $n\\times (p-1)n$ matrix $A$ and an invertible $n\\times n$ matrix $C$ such that stacking $p-1$ copies of $A$ vertically gives a matrix with nonzero permanent?",
+      "title": "An Alon–Tarsi basis with an invertible complement"
+    },
+    "zh": {
+      "contribution": "选出的列要通过积和式检验，剩余列还要组成线性基。这两个条件必须在同一次划分中满足。",
+      "credit": "Open Problem Garden 条目转述了 Matt DeVos 在早期文献《Matrix Choosability》中提出的加强版。",
+      "motivation": "任意选列后，余列可能线性相关。加强版要求同时控制两部分。",
+      "statement": "设 $p$ 为素数，$K$ 为任意特征为 $p$ 的域，$n$ 为非负整数，$B_1,\\ldots,B_p$ 为 $K$ 上可逆的 $n\\times n$ 矩阵。能否把 $[B_1\\ \\cdots\\ B_p]$ 的列划分为一个 $n\\times(p-1)n$ 矩阵 $A$ 和一个可逆的 $n\\times n$ 矩阵 $C$，使竖直叠放 $p-1$ 份 $A$ 得到的方阵的积和式非零？",
+      "title": "余列组成可逆矩阵的 Alon–Tarsi 基"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-065635-E311-StrongAlonTarsiBasisWithInvertibleComplement",
+  "review_scope": {
+    "boundary_cases": "Empty matrices have determinant and permanent one. In characteristic two either block works, leaving the other invertible. With one row keep any column and use all others.",
+    "correspondence": {
+      "conclusion": "The stacked first part has nonzero permanent and the second has nonzero determinant.",
+      "correspondence": "A partition can be ordered to give this equivalence. Conversely the two images under the equivalence partition the positions. Reordering the selected columns preserves the permanent and reordering the others preserves nonsingularity.",
+      "definitions": "The disjoint sum labels the selected slots and the remaining slots. The equivalence assigns distinct original positions to all slots.",
+      "hypotheses": "Every input block has nonzero determinant in the same field.",
+      "reviewer": "site-review-oytzQO6PoQ25gMIAA3H9i4gTCQEDglR7Wh3sPS4Cxfc",
+      "scope": "Specializing to the prime field and discarding the condition on the complement yields the opening conjecture.",
+      "source_statement": "The second conjecture in the discussion asks for a partition over a field of prime characteristic."
+    },
+    "dependencies": "Mathlib fields, matrix determinants and permanents, and an equivalence of finite position types.",
+    "domains": "All fields of the given prime characteristic. For any larger universe the finitely many entries lie in a countable subfield generated over the prime field. Determinants and permanents commute with its embedding.",
+    "nonvacuity": "With identical identity matrices select the first blocks and reserve the last. The permanent is a product of nonzero factorials, and the remaining matrix is the identity.",
+    "preparer": "site-publication-6387a906449995092eb866424ce603b600f5f5f1",
+    "reviewer": "site-review-oytzQO6PoQ25gMIAA3H9i4gTCQEDglR7Wh3sPS4Cxfc",
+    "source_sha256": "65ce515167a5dd145e35c308a3b8838f4b5e5ae8c36bacdc2dca1daf32f8d723",
+    "target_digest": "ccaf9f0eeb366bd73ce96327a0b28365618220d98d8ad4ab0a061b8f6f0759ab"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Matt DeVos"
+    ],
+    "locator": "Open Problem Garden, node 152, Discussion, strong conjecture of DeVos",
+    "path": "README.md",
+    "prior_credit": "The Open Problem Garden entry attributes the strengthening to an earlier work by Matt DeVos. The linked Garden entry identifies that work as Matrix Choosability.",
+    "revision": "6387a906449995092eb866424ce603b600f5f5f1",
+    "sha256": "65ce515167a5dd145e35c308a3b8838f4b5e5ae8c36bacdc2dca1daf32f8d723"
+  },
+  "source_digest": "65ce515167a5dd145e35c308a3b8838f4b5e5ae8c36bacdc2dca1daf32f8d723",
+  "sources": {
+    "README.md": {
+      "sha256": "65ce515167a5dd145e35c308a3b8838f4b5e5ae8c36bacdc2dca1daf32f8d723"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.LinearAlgebra.Matrix.Permanent\nimport Mathlib.LinearAlgebra.Matrix.Determinant.Basic\nimport Mathlib.Data.Fintype.Prod\nimport Mathlib.Data.ZMod.Basic\nimport Mathlib.Algebra.CharP.Defs\n\ndef isAlonTarsiBasis {K : Type} [Field K] (p n : ℕ)\n    (A : Matrix (Fin n) (Fin (p - 1) × Fin n) K) : Prop :=\n  (Matrix.of (fun (i j : Fin (p - 1) × Fin n) => A i.2 j)).permanent ≠ 0\n\ndef wishpool_target_prop : Prop :=\n  ∀ (p n : ℕ), Nat.Prime p →\n    ∀ (K : Type) [Field K] [CharP K p],\n    ∀ B : Fin p → Matrix (Fin n) (Fin n) K,\n    (∀ r, (B r).det ≠ 0) →\n    ∃ f : ((Fin (p - 1) × Fin n) ⊕ Fin n) ≃ (Fin p × Fin n),\n      isAlonTarsiBasis p n (fun i j => B (f (Sum.inl j)).1 i (f (Sum.inl j)).2) ∧\n      (Matrix.of (fun (i j : Fin n) =>\n        B (f (Sum.inr j)).1 i (f (Sum.inr j)).2)).det ≠ 0\n",
+    "state": "preparing",
+    "target_digest": "ccaf9f0eeb366bd73ce96327a0b28365618220d98d8ad4ab0a061b8f6f0759ab"
+  },
+  "target_id": "proposition"
+}

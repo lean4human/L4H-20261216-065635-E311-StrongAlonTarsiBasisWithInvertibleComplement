@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "ccaf9f0eeb366bd73ce96327a0b28365618220d98d8ad4ab0a061b8f6f0759ab",
-      "source": {
-        "revision": "6387a906449995092eb866424ce603b600f5f5f1",
-        "path": "README.md",
-        "sha256": "65ce515167a5dd145e35c308a3b8838f4b5e5ae8c36bacdc2dca1daf32f8d723",
-        "authors": [
-          "Matt DeVos"
-        ],
-        "locator": "Open Problem Garden, node 152, Discussion, strong conjecture of DeVos",
-        "prior_credit": "The Open Problem Garden entry attributes the strengthening to an earlier work by Matt DeVos. The linked Garden entry identifies that work as Matrix Choosability."
-      },
       "reading": {
         "en": {
           "statement": "Let $p$ be prime, $K$ any field of characteristic $p$, and $B_1,\\ldots,B_p$ invertible $n\\times n$ matrices over $K$, where $n\\ge0$. Can the columns of $[B_1\\ \\cdots\\ B_p]$ be partitioned into an $n\\times (p-1)n$ matrix $A$ and an invertible $n\\times n$ matrix $C$ such that stacking $p-1$ copies of $A$ vertically gives a matrix with nonzero permanent?",
@@ -35,7 +23,43 @@
           "title": "余列组成可逆矩阵的 Alon–Tarsi 基",
           "value": "选出的列要通过积和式检验，剩余列还要组成线性基。这两个条件必须在同一次划分中满足。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Empty matrices have determinant and permanent one. In characteristic two either block works, leaving the other invertible. With one row keep any column and use all others.",
+        "correspondence": {
+          "conclusion": "The stacked first part has nonzero permanent and the second has nonzero determinant.",
+          "correspondence": "A partition can be ordered to give this equivalence. Conversely the two images under the equivalence partition the positions. Reordering the selected columns preserves the permanent and reordering the others preserves nonsingularity.",
+          "definitions": "The disjoint sum labels the selected slots and the remaining slots. The equivalence assigns distinct original positions to all slots.",
+          "hypotheses": "Every input block has nonzero determinant in the same field.",
+          "reviewer": "site-review-oytzQO6PoQ25gMIAA3H9i4gTCQEDglR7Wh3sPS4Cxfc",
+          "scope": "Specializing to the prime field and discarding the condition on the complement yields the opening conjecture.",
+          "source_statement": "The second conjecture in the discussion asks for a partition over a field of prime characteristic."
+        },
+        "dependencies": "Mathlib fields, matrix determinants and permanents, and an equivalence of finite position types.",
+        "domains": "All fields of the given prime characteristic. For any larger universe the finitely many entries lie in a countable subfield generated over the prime field. Determinants and permanents commute with its embedding.",
+        "evidence": {
+          "audit_sha256": "797462bb53429724b5a264a71c1712e1844cdea47723715b8b64d31cf16cab22",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d839843bc948367d28663e246108c2a168965a388c3e0c248904c220a2301b19"
+        },
+        "nonvacuity": "With identical identity matrices select the first blocks and reserve the last. The permanent is a product of nonzero factorials, and the remaining matrix is the identity.",
+        "preparer": "site-publication-6387a906449995092eb866424ce603b600f5f5f1",
+        "reviewer": "site-review-oytzQO6PoQ25gMIAA3H9i4gTCQEDglR7Wh3sPS4Cxfc",
+        "source_sha256": "65ce515167a5dd145e35c308a3b8838f4b5e5ae8c36bacdc2dca1daf32f8d723",
+        "target_digest": "ccaf9f0eeb366bd73ce96327a0b28365618220d98d8ad4ab0a061b8f6f0759ab"
+      },
+      "source": {
+        "authors": [
+          "Matt DeVos"
+        ],
+        "locator": "Open Problem Garden, node 152, Discussion, strong conjecture of DeVos",
+        "path": "README.md",
+        "prior_credit": "The Open Problem Garden entry attributes the strengthening to an earlier work by Matt DeVos. The linked Garden entry identifies that work as Matrix Choosability.",
+        "revision": "6387a906449995092eb866424ce603b600f5f5f1",
+        "sha256": "65ce515167a5dd145e35c308a3b8838f4b5e5ae8c36bacdc2dca1daf32f8d723"
+      },
+      "state": "ready",
+      "target_digest": "ccaf9f0eeb366bd73ce96327a0b28365618220d98d8ad4ab0a061b8f6f0759ab"
     }
   }
 }
