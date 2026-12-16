@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065635-E311-StrongAlonTarsiBasisWithInvertibleComplement",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ccaf9f0eeb366bd73ce96327a0b28365618220d98d8ad4ab0a061b8f6f0759ab",
+      "source": {
+        "revision": "6387a906449995092eb866424ce603b600f5f5f1",
+        "path": "README.md",
+        "sha256": "65ce515167a5dd145e35c308a3b8838f4b5e5ae8c36bacdc2dca1daf32f8d723",
+        "authors": [
+          "Matt DeVos"
+        ],
+        "locator": "Open Problem Garden, node 152, Discussion, strong conjecture of DeVos",
+        "prior_credit": "The Open Problem Garden entry attributes the strengthening to an earlier work by Matt DeVos. The linked Garden entry identifies that work as Matrix Choosability."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $p$ be prime, $K$ any field of characteristic $p$, and $B_1,\\ldots,B_p$ invertible $n\\times n$ matrices over $K$, where $n\\ge0$. Can the columns of $[B_1\\ \\cdots\\ B_p]$ be partitioned into an $n\\times (p-1)n$ matrix $A$ and an invertible $n\\times n$ matrix $C$ such that stacking $p-1$ copies of $A$ vertically gives a matrix with nonzero permanent?",
+          "title": "An Alon–Tarsi basis with an invertible complement",
+          "value": "The selected columns must pass the permanent test while all remaining columns form a linear basis. Both requirements apply to the same partition."
+        },
+        "zh": {
+          "statement": "设 $p$ 为素数，$K$ 为任意特征为 $p$ 的域，$n$ 为非负整数，$B_1,\\ldots,B_p$ 为 $K$ 上可逆的 $n\\times n$ 矩阵。能否把 $[B_1\\ \\cdots\\ B_p]$ 的列划分为一个 $n\\times(p-1)n$ 矩阵 $A$ 和一个可逆的 $n\\times n$ 矩阵 $C$，使竖直叠放 $p-1$ 份 $A$ 得到的方阵的积和式非零？",
+          "title": "余列组成可逆矩阵的 Alon–Tarsi 基",
+          "value": "选出的列要通过积和式检验，剩余列还要组成线性基。这两个条件必须在同一次划分中满足。"
+        }
+      }
+    }
+  }
 }
